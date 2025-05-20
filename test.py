@@ -2,8 +2,8 @@
 
 import tweepy
 import regular_tweet
-from get_oauth import get_oauth
-from takoyaki import Takoyaki
+from Library.get_oauth import get_oauth
+from Library.takoyaki import Takoyaki
 
 
 class TakoyakiTest:
